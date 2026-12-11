@@ -7,7 +7,10 @@ A lightweight **Obsidian** plugin designed to speed up your note-linking workflo
 ## 🌟 Key Features
 
 * **Instant Linking:** Converts the current selection or the word under your cursor into a `[[note]]` link.
+* **Multi-Word Linking:** `Cmd/Ctrl + Alt + 1…9` links the last 1 to 9 words before the cursor in one go, without selecting them first.
 * **Background Note Creation:** Automatically generates the empty `.md` file in your vault (`app.vault.create`) without requiring you to click the link or open a new tab.
+* **Choose Where Notes Go:** In the plugin settings, save new notes in the same folder as the current file, or in a custom folder (created automatically if it does not exist).
+* **Punctuation-Aware:** Leading and trailing punctuation stays outside the link, so `hello, Talete.` becomes `hello, [[Talete]].`
 * **Smart Alias Handling:** If the highlighted text contains special characters, Markdown formatting, or line breaks, the plugin cleans up the string for the OS file system and generates an alias link: `[[CleanedName|Original Text]]`.
 * **File Name Sanitization:** Automatically removes illegal operating system characters (`/ \ ? % * : | " < >`) to ensure valid file names across Windows, macOS, and Linux.
 * **Zero Distractions:** Automatically repositions your cursor immediately after the newly created link so you can keep typing without breaking focus.
@@ -18,23 +21,32 @@ A lightweight **Obsidian** plugin designed to speed up your note-linking workflo
 ## 🚀 How It Works
 
 1. Place your cursor on a word or highlight a phrase in the editor.
-2. Press the keyboard shortcut (`Cmd + Shift + E` / `Ctrl + Shift + E`).
+2. Press the keyboard shortcut (`Cmd + Shift + E` / `Ctrl + Shift + E`), or use `Cmd/Ctrl + Alt + 1…9` to link several preceding words at once.
 3. The plugin will:
    * Replace the text with `[[NoteName]]` (or `[[CleanName|Original Text]]`).
    * Check if the file already exists in your Vault.
-   * If it does not exist, create the physical `.md` file in your default new note location.
+   * If it does not exist, create the physical `.md` file in the folder chosen in the plugin settings.
    * Move the cursor directly after the trailing `]]` brackets.
 
 ---
 
 ## ⌨️ Default Keyboard Shortcuts
 
-| Operating System | Hotkey |
-| --- | --- |
-| **macOS** | `Cmd` + `Shift` + `E` |
-| **Windows / Linux** | `Ctrl` + `Shift` + `E` |
+| Action | macOS | Windows / Linux |
+| --- | --- | --- |
+| Link selection / word under cursor | `Cmd` + `Shift` + `E` | `Ctrl` + `Shift` + `E` |
+| Link the last 1–9 words | `Cmd` + `Alt` + `1…9` | `Ctrl` + `Alt` + `1…9` |
 
-*(You can customize this keybinding anytime under **Settings > Hotkeys** by searching for "Mark and Link").*
+*(You can customize these keybindings anytime under **Settings > Hotkeys** by searching for "Mark and Link".)*
+
+---
+
+## ⚙️ Settings
+
+Under **Settings > Mark & Link** you can choose where new notes are saved:
+
+* **Same folder as the current file** (default)
+* **Custom folder:** enter a vault-relative path such as `Inbox` or `Risorse/Note`; it is created automatically if needed.
 
 ---
 
