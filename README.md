@@ -1,4 +1,4 @@
-# Mark & Link
+# Mark e Link
 
 A lightweight **Obsidian** plugin designed to speed up your note-linking workflow. With a single keyboard shortcut, it converts selected text (or the word under the cursor) into an internal link and **physically creates the new `.md` file in the background** without interrupting your writing flow.
 
@@ -37,13 +37,13 @@ A lightweight **Obsidian** plugin designed to speed up your note-linking workflo
 | Link selection / word under cursor | `Cmd` + `Shift` + `E` | `Ctrl` + `Shift` + `E` |
 | Link the last 1–9 words | `Cmd` + `Alt` + `1…9` | `Ctrl` + `Alt` + `1…9` |
 
-*(You can customize these keybindings anytime under **Settings > Hotkeys** by searching for "Mark and Link".)*
+*(You can customize these keybindings anytime under **Settings > Hotkeys** by searching for "Mark e Link".)*
 
 ---
 
 ## ⚙️ Settings
 
-Under **Settings > Mark & Link** you can choose where new notes are saved:
+Under **Settings > Mark e Link** you can choose where new notes are saved:
 
 * **Same folder as the current file** (default)
 * **Custom folder:** enter a vault-relative path such as `Inbox` or `Risorse/Note`; it is created automatically if needed.
@@ -57,7 +57,7 @@ Under **Settings > Mark & Link** you can choose where new notes are saved:
    `.obsidian/plugins/mark-and-link/`
 3. Copy the downloaded files into that folder.
 4. Reload Obsidian or restart the app.
-5. Navigate to **Settings > Community plugins** and toggle on **Mark & Link**.
+5. Navigate to **Settings > Community plugins** and toggle on **Mark e Link**.
 
 ---
 
